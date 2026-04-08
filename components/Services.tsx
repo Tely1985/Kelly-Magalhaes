@@ -4,69 +4,60 @@ import { ServiceItem } from '../types';
 import { Brain, Heart, FileText, ArrowRight, X, CheckCircle2 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
-const services: ServiceItem[] = [
-  {
-    id: 'psicoterapia',
-    title: 'Psicoterapia para crianças e adolescentes',
-    description: 'Atendimento direcionado ao desenvolvimento emocional e fortalecimento de vínculos em cada fase do desenvolvimento.',
-    icon: Heart,
-    image: '/psicoterapia.webp',
-    link: '/terapiainfantil',
-    content: {
-      mainText: 'Atendimento psicológico direcionado a crianças e adolescentes, com foco no desenvolvimento emocional, fortalecimento de vínculos, manejo de comportamentos, apoio em dificuldades escolares e promoção de saúde mental em cada fase do desenvolvimento.\n\nO processo terapêutico considera o contexto familiar, social e escolar, respeitando a individualidade de cada criança ou adolescente, utilizando estratégias adequadas à idade para favorecer a expressão emocional, o autoconhecimento e o enfrentamento dos desafios do dia a dia.',
-      sections: [
-        {
-          title: 'Como funciona a terapia infantil?',
-          text: 'A terapia com crianças acontece de forma lúdica e adequada à faixa etária, utilizando brincadeiras, jogos, desenhos e histórias como meios de expressão emocional e comunicação. Esses recursos permitem que a criança expresse sentimentos, medos e dificuldades de maneira natural, respeitando seu ritmo e seu desenvolvimento.\n\nO processo terapêutico busca compreender o comportamento da criança em seus diferentes contextos, como família, escola e convivência social. Quando necessário, os responsáveis participam de orientações pontuais, contribuindo para o fortalecimento do vínculo.'
-        },
-        {
-          title: 'A importância da terapia na infância',
-          text: 'A terapia na infância contribui para o desenvolvimento emocional saudável, auxiliando a criança a reconhecer, expressar e compreender seus sentimentos de forma adequada à sua idade. Esse acompanhamento favorece a construção da autoestima, o fortalecimento de habilidades sociais e a prevenção de dificuldades emocionais que podem se intensificar.'
-        }
-      ]
-    }
-  },
-  {
-    id: 'avaliacao-psicologica',
-    title: 'Avaliação Psicológica',
-    description: 'Processo técnico e científico para compreender o funcionamento emocional e cognitivo em diferentes contextos.',
-    icon: Brain,
-    image: '/avaliacao-psicologica.webp',
-    content: {
-      mainText: 'A avaliação psicológica é aplicada em diferentes contextos, como clínico, escolar, profissional e no trânsito, contribuindo para decisões mais seguras e fundamentadas.\n\nEla auxilia na identificação de dificuldades emocionais, cognitivas e comportamentais, apoia escolhas de carreira, processos de habilitação, acompanhamento do desenvolvimento e o direcionamento de intervenções, além de orientar famílias e outros profissionais envolvidos.',
-      sections: [
-        {
-          title: 'O que é avaliação psicológica?',
-          text: 'A avaliação psicológica é um processo técnico e científico utilizado para compreender o funcionamento emocional, cognitivo e comportamental de uma pessoa. Ela envolve a coleta de informações por meio de entrevistas, observações e aplicação de testes psicológicos validados.\n\nO objetivo é auxiliar na compreensão das demandas apresentadas, no diagnóstico e no direcionamento de intervenções. Esse processo é conduzido de forma ética, respeitando a individualidade e o contexto de cada pessoa avaliada.'
-        }
-      ]
-    }
-  },
-  {
-    id: 'avaliacao-neuro',
-    title: 'Avaliação Neuropsicológica',
-    description: 'Investigação da relação entre o cérebro e o comportamento através de testes padronizados.',
-    icon: FileText,
-    image: '/avaliacao-neuropsicologica.webp',
-    content: {
-      mainText: 'A avaliação neuropsicológica é aplicada em contextos clínicos, educacionais e de reabilitação, contribuindo para a compreensão do funcionamento cognitivo ao longo do desenvolvimento e da vida adulta.\n\nEla auxilia na investigação de atenção, memória, linguagem, funções executivas e aprendizagem, apoia diagnósticos, planejamento de intervenções, processos de reabilitação e orientações para família, escola e outros profissionais.',
-      sections: [
-        {
-          title: 'O que é Avaliação Neuropsicológica',
-          text: 'A avaliação neuropsicológica é um processo clínico que investiga a relação entre o funcionamento do cérebro e o comportamento. Ela utiliza entrevistas e testes padronizados para analisar habilidades como atenção, memória, linguagem e funções executivas.'
-        },
-        {
-          title: 'Quando realizar avaliação neuropsicológica',
-          text: 'É indicada quando há dificuldades de atenção, memória, aprendizagem, mudanças de comportamento ou suspeitas de alterações cognitivas. Traz benefícios ao possibilitar uma compreensão detalhada das habilidades e dificuldades, contribuindo para diagnósticos mais precisos e planejamento de intervenções.'
-        }
-      ]
-    }
-  }
-];
+interface ServicesProps {
+  titulo?: string;
+  subtitulo?: string;
+  descricao?: string;
+  servicosData?: ServiceItem[];
+}
 
-export const Services: React.FC = () => {
+export const Services: React.FC<ServicesProps> = ({
+  titulo = "Nossas Especialidades",
+  subtitulo = "O que oferecemos",
+  descricao = "Oferecemos um atendimento completo e integrado, focado nas necessidades específicas de cada fase do desenvolvimento.",
+  servicosData = []
+}) => {
   const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
   const navigate = useNavigate();
+
+  // Se não vier dados do WP, usamos o fallback
+  const servicesList = servicosData.length > 0 ? servicosData : [
+    {
+      id: 'psicoterapia',
+      title: 'Psicoterapia para crianças e adolescentes',
+      description: 'Atendimento psicológico direcionado ao desenvolvimento emocional de crianças, adolescentes e jovens adultos por meio da TCC.',
+      icon: Heart,
+      image: '/psicoterapia.webp',
+      link: '/terapiainfantil',
+      content: {
+        mainText: 'A psicoterapia infantil com ênfase em Terapia Cognitivo-Comportamental (TCC) é uma abordagem estruturada, científica e adaptada à linguagem da criança. Por meio de técnicas lúdicas, histórias, jogos e atividades práticas, a TCC ajuda a criança a entender seus pensamentos, emoções e comportamentos — e a desenvolver novas formas de lidar com as situações do dia a dia.',
+        sections: [] // Fallback simplificado para o exemplo
+      }
+    },
+    {
+      id: 'avaliacao-psicologica',
+      title: 'Avaliação Psicológica',
+      description: 'Processo técnico e científico para compreender o funcionamento psíquico e emocional através de testes e observações.',
+      icon: Brain,
+      image: '/avaliacao-psicologica.webp',
+      content: {
+        mainText: 'A avaliação psicológica é aplicada em diferentes contextos, visando identificar potencialidades e dificuldades do indivíduo para orientar o melhor encaminhamento profissional ou clínico.',
+        sections: []
+      }
+    },
+    {
+      id: 'avaliacao-neuro',
+      title: 'Avaliação Neuropsicológica',
+      description: 'Investigação da relação entre o cérebro e o comportamento através de testes padronizados para identificar funções cognitivas.',
+      icon: FileText,
+      image: '/avaliacao-neuropsicologica.webp',
+      content: {
+        mainText: 'A avaliação neuropsicológica investiga funções como memória, atenção, linguagem e funções executivas, auxiliando no diagnóstico de transtornos do desenvolvimento e neurodegenerativos.',
+        sections: []
+      }
+    }
+  ];
+
 
   // Lock scroll when modal is open
   useEffect(() => {
@@ -89,15 +80,15 @@ export const Services: React.FC = () => {
   return (
     <Section id="especialidades" className="bg-white">
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <h2 className="text-accent font-bold tracking-widest uppercase mb-2 text-sm">O que oferecemos</h2>
-        <h3 className="text-4xl font-serif font-bold text-primary mb-4">Nossas Especialidades</h3>
+        <h2 className="text-accent font-bold tracking-widest uppercase mb-2 text-sm">{subtitulo}</h2>
+        <h3 className="text-4xl font-serif font-bold text-primary mb-4">{titulo}</h3>
         <p className="text-gray-500">
-          Oferecemos um atendimento completo e integrado, focado nas necessidades específicas de cada fase do desenvolvimento.
+          {descricao}
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        {services.map((service) => (
+        {servicesList.map((service : ServiceItem) => (
           <div
             key={service.id}
             className="group relative bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col h-full cursor-pointer"
@@ -112,7 +103,7 @@ export const Services: React.FC = () => {
                 className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute top-4 right-4 z-20 bg-white p-3 rounded-full shadow-md text-primary">
-                <service.icon size={24} />
+                {service.icon && React.createElement(service.icon, { size: 24 })}
               </div>
             </div>
 

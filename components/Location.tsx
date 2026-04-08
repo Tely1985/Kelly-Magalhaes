@@ -5,18 +5,31 @@ import { Button } from './Button';
 
 interface LocationProps {
   variant?: 'default' | 'transparent';
+  titulo?: string;
+  subtitulo?: string;
+  endereco?: string;
+  telefone?: string;
+  whatsappLink?: string;
+  email?: string;
+  instagram?: string;
 }
 
-export const Location: React.FC<LocationProps> = ({ variant = 'default' }) => {
-  const instagramLink = "https://www.instagram.com/psicobrunamagalhaes";
-  const whatsappLink = "https://wa.me/5519996682190?text=Ol%C3%A1%20vim%20do%20site%2C%20Gostaria%20de%20agendar%20uma%20consulta%20particular!";
-
+export const Location: React.FC<LocationProps> = ({ 
+  variant = 'default',
+  titulo = "Local de Atendimento",
+  subtitulo = "Onde Estamos",
+  endereco = "Rua Achiles Zanaga, 57<br />Americana, SP",
+  telefone = "+55 19 99668-2190",
+  whatsappLink = "https://wa.me/5519996682190?text=Ol%C3%A1%2C%20Gostaria%20de%20agendar%20uma%20consulta%20Psic%C3%B3loga%20Particular",
+  email = "brunamagalhaes.psi@gmail.com",
+  instagram = "https://www.instagram.com/psicobrunamagalhaes"
+}) => {
   const content = (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
       {/* Info */}
       <div className="flex flex-col justify-center">
-        <h2 className="text-accent font-bold tracking-widest uppercase mb-2 text-sm">Onde Estamos</h2>
-        <h3 className="text-4xl md:text-5xl font-serif font-bold mb-8">Local de Atendimento</h3>
+        <h2 className="text-accent font-bold tracking-widest uppercase mb-2 text-sm">{subtitulo}</h2>
+        <h3 className="text-4xl md:text-5xl font-serif font-bold mb-8">{titulo}</h3>
 
         <div className="space-y-8">
           <div className="flex items-start gap-4">
@@ -25,7 +38,7 @@ export const Location: React.FC<LocationProps> = ({ variant = 'default' }) => {
             </div>
             <div>
               <h4 className="text-xl font-bold mb-1">Endereço Presencial</h4>
-              <p className="text-gray-300">Rua Achiles Zanaga, 57<br />Americana, SP</p>
+              <p className="text-gray-300" dangerouslySetInnerHTML={{ __html: endereco.replace(/\n/g, '<br />') }}></p>
             </div>
           </div>
 
@@ -35,7 +48,7 @@ export const Location: React.FC<LocationProps> = ({ variant = 'default' }) => {
             </div>
             <div>
               <h4 className="text-xl font-bold mb-1">Contato</h4>
-              <p className="text-gray-300">+55 19 99668-2190</p>
+              <p className="text-gray-300">{telefone}</p>
             </div>
           </div>
 
@@ -45,7 +58,7 @@ export const Location: React.FC<LocationProps> = ({ variant = 'default' }) => {
             </div>
             <div>
               <h4 className="text-xl font-bold mb-1">Email</h4>
-              <p className="text-gray-300">brunamagalhaes.psi@gmail.com</p>
+              <p className="text-gray-300">{email}</p>
             </div>
           </div>
         </div>
@@ -61,7 +74,7 @@ export const Location: React.FC<LocationProps> = ({ variant = 'default' }) => {
           <Button
             variant="instagram"
             className="w-full sm:w-auto"
-            onClick={() => window.open(instagramLink, '_blank')}
+            onClick={() => window.open(instagram, '_blank')}
           >
             <Instagram className="mr-2" size={18} />
             Siga no Instagram

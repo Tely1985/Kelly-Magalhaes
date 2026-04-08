@@ -3,35 +3,47 @@ import { Section } from './Section';
 import { FaqItem } from '../types';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 
-const faqData: FaqItem[] = [
-  {
-    question: "O que é a psicoterapia?",
-    answer: "Psicoterapia é um processo de cuidado emocional conduzido por um psicólogo, onde a pessoa pode falar livremente sobre seus sentimentos, pensamentos e dificuldades. Por meio do diálogo, escuta acolhedora e técnicas específicas, a terapia ajuda no autoconhecimento, na superação de conflitos e no desenvolvimento de uma vida mais equilibrada e saudável."
-  },
-  {
-    question: "Como a psicoterapia me ajuda?",
-    answer: "A psicoterapia pode te ajudar a entender melhor seus sentimentos, lidar com ansiedade, estresse ou tristeza, melhorar seus relacionamentos, fortalecer sua autoestima e encontrar novas formas de enfrentar os desafios da vida. É um espaço de escuta, acolhimento e transformação pessoal."
-  },
-  {
-    question: "Preciso fazer terapia?",
-    answer: "Você pode precisar de terapia se estiver se sentindo sobrecarregado, ansioso, triste com frequência, com dificuldades nos relacionamentos, enfrentando mudanças importantes ou simplesmente buscando se conhecer melhor. Se algo está afetando seu bem-estar, a terapia pode ajudar."
-  },
-  {
-    question: "A terapia é confidencial?",
-    answer: "Sim, a terapia é um processo totalmente confidencial. Tudo o que você compartilha nas sessões é protegido por sigilo profissional, garantindo um espaço seguro e respeitoso para você se expressar livremente."
-  },
-  {
-    question: "Quanto tempo dura o tratamento psicológico?",
-    answer: "O número de sessões varia de acordo com a necessidade de cada pessoa; geralmente, as primeiras consultas servem para compreender a demanda, alinhar objetivos e definir o plano terapêutico, e a continuidade do tratamento depende da evolução e das necessidades individuais."
-  },
-  {
-    question: "Quanto tempo dura cada sessão?",
-    answer: "Cada sessão de terapia dura 50 minutos. Esse tempo é ideal para que você possa falar com calma, refletir e trabalhar as questões com o psicólogo de forma cuidadosa e produtiva."
-  }
-];
+interface FAQProps {
+  titulo?: string;
+  subtitulo?: string;
+  faqData?: FaqItem[];
+}
 
-export const FAQ: React.FC = () => {
+export const FAQ: React.FC<FAQProps> = ({ 
+  titulo = "Perguntas Frequentes", 
+  subtitulo = "Tira-Dúvidas", 
+  faqData = [] 
+}) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  // Fallback caso não venham dados
+  const faqs = faqData.length > 0 ? faqData : [
+    {
+      question: "Como saber se meu filho precisa de terapia?",
+      answer: "Mudanças bruscas de comportamento, isolamento, queda no rendimento escolar, irritabilidade excessiva, medos intensos ou sinais de ansiedade são indicativos importantes. Se você percebe que o sofrimento emocional está interferindo na rotina ou no desenvolvimento da criança, a avaliação de um profissional é recomendada."
+    },
+    {
+      question: "Como funciona a primeira sessão?",
+      answer: "Geralmente, a primeira sessão é realizada apenas com os pais ou responsáveis (anamnese). É o momento de entender a história da criança, as dificuldades percebidas e as expectativas da família, para que possamos traçar o melhor plano terapêutico."
+    },
+    {
+      question: "Os pais participam das sessões?",
+      answer: "Sim, de forma periódica. No atendimento infantil, os pais são fundamentais. Além das sessões individuais com a criança, realizamos sessões de orientação parental para alinhar estratégias e fortalecer os vínculos familiares."
+    },
+    {
+      question: "Como a TCC ajuda crianças e adolescentes?",
+      answer: "A Terapia Cognitivo-Comportamental utiliza técnicas lúdicas e práticas para ajudar a criança a identificar emoções, transformar pensamentos que causam sofrimento e desenvolver novos comportamentos e habilidades para lidar com desafios."
+    },
+    {
+      question: "Quanto tempo dura o tratamento?",
+      answer: "Não há um tempo pré-definido, pois cada criança tem seu ritmo de desenvolvimento e cada demanda possui uma complexidade. O acompanhamento é revisado periodicamente junto aos responsáveis."
+    },
+    {
+      question: "A partir de qual idade é feito o atendimento?",
+      answer: "Atendo crianças a partir dos 6 anos de idade, adolescentes e jovens adultos até os 25 anos, adaptando a linguagem e as técnicas para cada fase do desenvolvimento."
+    }
+  ];
+
 
   const toggleFaq = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -42,12 +54,12 @@ export const FAQ: React.FC = () => {
       <div className="max-w-3xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="text-xs font-bold tracking-widest uppercase text-accent mb-3 block">Tira-Dúvidas</span>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary">Perguntas Frequentes</h2>
+          <span className="text-xs font-bold tracking-widest uppercase text-accent mb-3 block">{subtitulo}</span>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary">{titulo}</h2>
         </div>
 
         <div className="space-y-5">
-          {faqData.map((item, index) => {
+          {faqs.map((item, index) => {
             const isOpen = openIndex === index;
             return (
               <div

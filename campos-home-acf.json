@@ -1,0 +1,447 @@
+[
+  {
+    "key": "group_home_page",
+    "title": "Configurações da Home",
+    "fields": [
+      {
+        "key": "field_hero_badge",
+        "label": "Hero - Pequeno texto",
+        "name": "hero_badge",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Psicologia & Neuropsicologia"
+      },
+      {
+        "key": "field_hero_titulo",
+        "label": "Hero - Título Principal",
+        "name": "hero_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Terapia Cognitivo"
+      },
+      {
+        "key": "field_hero_titulo_italico",
+        "label": "Hero - Título em Itálico",
+        "name": "hero_titulo_italico",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Comportamental"
+      },
+      {
+        "key": "field_hero_texto",
+        "label": "Hero - Texto de Apoio",
+        "name": "hero_texto",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Equilíbrio emocional e desenvolvimento para crianças, adolescentes e jovens adultos. Um acompanhamento pautado na ética e na excelência.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_sobre_titulo",
+        "label": "Sobre - Subtítulo",
+        "name": "sobre_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Apresentação"
+      },
+      {
+        "key": "field_sobre_nome",
+        "label": "Sobre - Nome Principal",
+        "name": "sobre_nome",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Bruna Kelly Magalhães"
+      },
+      {
+        "key": "field_sobre_texto",
+        "label": "Sobre - História (Texto Livre)",
+        "name": "sobre_texto",
+        "type": "textarea",
+        "instructions": "Pode usar HTML básico como <strong>",
+        "required": 0,
+        "default_value": "Sou Psicóloga e Neuropsicóloga com <strong class=\"font-semibold text-primary\">13 anos de atuação clínica</strong>. Meu foco é proporcionar um ambiente seguro e ferramentas práticas para o enfrentamento de desafios emocionais e cognitivos.<br/><br/>A <strong class=\"font-semibold text-primary\">Terapia Cognitivo-Comportamental (TCC)</strong> é a base do meu trabalho, permitindo uma intervenção estruturada e eficiente em casos de ansiedade, dificuldades escolares e fases de transição.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_sobre_features",
+        "label": "Sobre - Tópicos de Destaque",
+        "name": "sobre_features",
+        "type": "textarea",
+        "instructions": "Um por linha",
+        "required": 0,
+        "default_value": "Especialista em TCC\nNeuropsicóloga Clínica\nAtendimento de 6 a 25 anos\nSuporte às Famílias",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_sobre_selo",
+        "label": "Sobre - Texto do Selo (Estrelas)",
+        "name": "sobre_selo",
+        "type": "text",
+        "instructions": "+17 avaliações 5 estrelas de clientes no Google.",
+        "required": 0,
+        "default_value": "+17 avaliações 5 estrelas de clientes no Google."
+      },
+      {
+        "key": "field_servicos_titulo",
+        "label": "Serviços - Título Principal",
+        "name": "servicos_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Nossas Especialidades"
+      },
+      {
+        "key": "field_servicos_subtitulo",
+        "label": "Serviços - Subtítulo",
+        "name": "servicos_subtitulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "O que oferecemos"
+      },
+      {
+        "key": "field_servicos_descricao",
+        "label": "Serviços - Texto Introdutório",
+        "name": "servicos_descricao",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Oferecemos um atendimento completo e integrado para o desenvolvimento emocional e cognitivo.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_1_titulo",
+        "label": "Serviço 1 - Título",
+        "name": "servico_1_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Psicoterapia para crianças e adolescentes"
+      },
+      {
+        "key": "field_servico_1_descricao",
+        "label": "Serviço 1 - Resumo",
+        "name": "servico_1_descricao",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Atendimento psicológico direcionado ao desenvolvimento emocional de crianças, adolescentes e jovens adultos por meio da TCC.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_1_conteudo",
+        "label": "Serviço 1 - Texto do Modal",
+        "name": "servico_1_conteudo",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "A psicoterapia infantil com ênfase em Terapia Cognitivo-Comportamental (TCC) é uma abordagem estruturada, científica e adaptada à linguagem da criança. Por meio de técnicas lúdicas, histórias, jogos e atividades práticas, a TCC ajuda a criança a entender seus pensamentos, emoções e comportamentos — e a desenvolver novas formas de lidar com as situações do dia a dia.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_2_titulo",
+        "label": "Serviço 2 - Título",
+        "name": "servico_2_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Avaliação Psicológica"
+      },
+      {
+        "key": "field_servico_2_descricao",
+        "label": "Serviço 2 - Resumo",
+        "name": "servico_2_descricao",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Processo técnico e científico para compreender o funcionamento psíquico e emocional através de testes e observações.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_2_conteudo",
+        "label": "Serviço 2 - Texto do Modal",
+        "name": "servico_2_conteudo",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "A avaliação psicológica é aplicada em diferentes contextos, visando identificar potencialidades e dificuldades do indivíduo para orientar o melhor encaminhamento profissional ou clínico.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_3_titulo",
+        "label": "Serviço 3 - Título",
+        "name": "servico_3_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Avaliação Neuropsicológica"
+      },
+      {
+        "key": "field_servico_3_descricao",
+        "label": "Serviço 3 - Resumo",
+        "name": "servico_3_descricao",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Investigação da relação entre o cérebro e o comportamento através de testes padronizados para identificar funções cognitivas.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_servico_3_conteudo",
+        "label": "Serviço 3 - Texto do Modal",
+        "name": "servico_3_conteudo",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "A avaliação neuropsicológica investiga funções como memória, atenção, linguagem e funções executivas, auxiliando no diagnóstico de transtornos do desenvolvimento e neurodegenerativos.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_titulo",
+        "label": "FAQ - Título Principal",
+        "name": "faq_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Perguntas Frequentes"
+      },
+      {
+        "key": "field_faq_subtitulo",
+        "label": "FAQ - Subtítulo",
+        "name": "faq_subtitulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Tira-Dúvidas"
+      },
+      {
+        "key": "field_faq_1_pergunta",
+        "label": "FAQ 1 - Pergunta",
+        "name": "faq_1_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "O que é a psicoterapia?"
+      },
+      {
+        "key": "field_faq_1_resposta",
+        "label": "FAQ 1 - Resposta",
+        "name": "faq_1_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Psicoterapia é um processo de cuidado emocional conduzido por um psicólogo especializado, que visa auxiliar o indivíduo a lidar com desafios, promover autoconhecimento e equilíbrio emocional.",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_2_pergunta",
+        "label": "FAQ 2 - Pergunta",
+        "name": "faq_2_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": ""
+      },
+      {
+        "key": "field_faq_2_resposta",
+        "label": "FAQ 2 - Resposta",
+        "name": "faq_2_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_3_pergunta",
+        "label": "FAQ 3 - Pergunta",
+        "name": "faq_3_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": ""
+      },
+      {
+        "key": "field_faq_3_resposta",
+        "label": "FAQ 3 - Resposta",
+        "name": "faq_3_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_4_pergunta",
+        "label": "FAQ 4 - Pergunta",
+        "name": "faq_4_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": ""
+      },
+      {
+        "key": "field_faq_4_resposta",
+        "label": "FAQ 4 - Resposta",
+        "name": "faq_4_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_5_pergunta",
+        "label": "FAQ 5 - Pergunta",
+        "name": "faq_5_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": ""
+      },
+      {
+        "key": "field_faq_5_resposta",
+        "label": "FAQ 5 - Resposta",
+        "name": "faq_5_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_faq_6_pergunta",
+        "label": "FAQ 6 - Pergunta",
+        "name": "faq_6_pergunta",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": ""
+      },
+      {
+        "key": "field_faq_6_resposta",
+        "label": "FAQ 6 - Resposta",
+        "name": "faq_6_resposta",
+        "type": "textarea",
+        "instructions": "",
+        "required": 0,
+        "default_value": "",
+        "rows": 4,
+        "new_lines": "br"
+      },
+      {
+        "key": "field_local_titulo",
+        "label": "Local - Título Principal",
+        "name": "local_titulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Local de Atendimento"
+      },
+      {
+        "key": "field_local_subtitulo",
+        "label": "Local - Subtítulo",
+        "name": "local_subtitulo",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Onde Estamos"
+      },
+      {
+        "key": "field_local_endereco",
+        "label": "Local - Endereço Completo",
+        "name": "local_endereco",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "Rua Achiles Zanaga, 57 - Americana, SP"
+      },
+      {
+        "key": "field_local_telefone",
+        "label": "Local - Telefone Visual",
+        "name": "local_telefone",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "+55 19 99668-2190"
+      },
+      {
+        "key": "field_local_whatsapp_link",
+        "label": "Local - Link do WhatsApp (API)",
+        "name": "local_whatsapp_link",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "https://wa.me/5519996682190?text=Ol%C3%A1%2C%20Gostaria%20de%20agendar%20uma%20consulta%20Psic%C3%B3loga%20Particular"
+      },
+      {
+        "key": "field_local_email",
+        "label": "Local - Email",
+        "name": "local_email",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "brunamagalhaes.psi@gmail.com"
+      },
+      {
+        "key": "field_local_instagram",
+        "label": "Local - Link Instagram",
+        "name": "local_instagram",
+        "type": "text",
+        "instructions": "",
+        "required": 0,
+        "default_value": "https://www.instagram.com/psicobrunamagalhaes"
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_type",
+          "operator": "==",
+          "value": "front_page"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+      "the_content",
+      "excerpt",
+      "discussion",
+      "comments"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "show_in_graphql": 1,
+    "graphql_field_name": "homeFields",
+    "map_graphql_types_from_location_rules": 0,
+    "graphql_types": [
+      "Page"
+    ]
+  }
+]

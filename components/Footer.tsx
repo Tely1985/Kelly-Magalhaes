@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
               <a href="https://www.instagram.com/psicobrunamagalhaes" target="_blank" rel="noopener noreferrer" className="p-2.5 bg-white/5 rounded-full hover:bg-accent transition-all duration-300 border border-white/10">
                 <Instagram size={18} />
               </a>
-              <a href="https://api.whatsapp.com/send/?phone=5519996682190&text=Ol%C3%A1+vim+do+site%2C+Gostaria+de+agendar+uma+consulta+particular%21&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" className="p-2.5 bg-white/5 rounded-full hover:bg-accent transition-all duration-300 border border-white/10">
+              <a href="https://wa.me/5519996682190?text=Ol%C3%A1%2C%20Gostaria%20de%20agendar%20uma%20consulta%20Psic%C3%B3loga%20Particular" target="_blank" rel="noopener noreferrer" className="p-2.5 bg-white/5 rounded-full hover:bg-accent transition-all duration-300 border border-white/10">
                 <MessageCircle size={18} />
               </a>
             </div>

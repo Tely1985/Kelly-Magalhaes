@@ -96,7 +96,7 @@ export const Header: React.FC = () => {
           </nav>
           <Button
             variant="primary"
-            onClick={() => window.open('https://wa.me/5519996682190', '_blank')}
+            onClick={() => window.open('https://wa.me/5519996682190?text=Ol%C3%A1%2C%20Gostaria%20de%20agendar%20uma%20consulta%20Psic%C3%B3loga%20Particular', '_blank')}
             className="px-6 py-2.5 text-xs shadow-none hover:shadow-lg"
           >
             Agendar Consulta
@@ -136,7 +136,7 @@ export const Header: React.FC = () => {
           </button>
         ))}
         <div className="mt-8">
-          <Button onClick={() => window.open('https://wa.me/5519996682190', '_blank')}>
+          <Button onClick={() => window.open('https://wa.me/5519996682190?text=Ol%C3%A1%2C%20Gostaria%20de%20agendar%20uma%20consulta%20Psic%C3%B3loga%20Particular', '_blank')}>
             Agendar Consulta
           </Button>
         </div>
